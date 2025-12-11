@@ -1,0 +1,26 @@
+
+@import "tailwindcss";
+
+.welcome{
+    color: white;
+    letter-spacing: 2px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: fadeIn 2s ease-in-out;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: url("./assets/cursor.png"), auto;
+}

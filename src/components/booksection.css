@@ -1,0 +1,18 @@
+
+.mybooks{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;  
+    text-align: center;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    text-transform: uppercase;  
+    text-shadow: 2px 2px 20px rgb(245, 3, 3) ;
+}
+  
+  .cursor-pointer {
+    cursor: pointer; /* Este es el cursor estándar de puntero */
+    cursor: url('../assets/cursorhover.png'), auto;
+  }
